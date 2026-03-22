@@ -26,6 +26,38 @@
       color: var(--text);
     }
 
+    header {
+      background: #24292f;
+      color: #ffffff;
+      padding: 18px 20px;
+      box-shadow: 0 2px 10px rgba(31, 35, 40, 0.15);
+    }
+
+    .header-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .header-inner h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav {
+      margin-top: 12px;
+    }
+
+    nav a {
+      display: inline-block;
+      margin-right: 14px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
     .container {
       max-width: 800px;
       margin: 64px auto;
@@ -70,6 +102,17 @@
   </style>
 </head>
 <body>
+  <header>
+    <div class="header-inner">
+      <h1>GitHub Overview</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="collaboration.html">Collaboration</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
   <main class="container">
     <section class="card">
       <h1>GitHub</h1>
@@ -94,7 +137,11 @@
         Learn more at
         <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a>.
       </p>
+      <p>
+        Use the navigation menu above to explore more GitHub pages in this simple website.
+      </p>
     </section>
   </main>
+  <script src="script.js"></script>
 </body>
 </html>
